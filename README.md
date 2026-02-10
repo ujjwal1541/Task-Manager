@@ -264,17 +264,4 @@ npm run build
 6. Lazy loading potential for routes
 7. Optimistic UI updates
 
-## Browser Support
 
-- Chrome (last 2 versions)
-- Firefox (last 2 versions)
-- Safari (last 2 versions)
-- Edge (last 2 versions)
-
-## License
-
-This project is part of a technical assessment and is for demonstration purposes.
-
-## Contact
-
-For questions or issues, please contact the development team.
